@@ -498,6 +498,10 @@ table {
   display: flex;
   column-gap: 0.5rem;
   transition: all 0.2s var(--transition);
+  -webkit-transition: all 0.2s var(--transition);
+  -moz-transition: all 0.2s var(--transition);
+  -ms-transition: all 0.2s var(--transition);
+  -o-transition: all 0.2s var(--transition);
 }
 
 .action-btn {
@@ -534,7 +538,6 @@ table {
   background-color: var(--first-color);
   color: var(--body-color);
   font-size: var(--tiny-font-size);
-
   white-space: nowrap;
   padding-inline: 0.625rem;
   border-radius: 0.25rem;
@@ -625,6 +628,10 @@ table {
 .action-btn:hover::after,
 .action-btn:hover::before {
   transform: translateX(-50%) translateY(-0.5rem);
+  -webkit-transform: translateX(-50%) translateY(-0.5rem);
+  -moz-transform: translateX(-50%) translateY(-0.5rem);
+  -ms-transform: translateX(-50%) translateY(-0.5rem);
+  -o-transform: translateX(-50%) translateY(-0.5rem);
 }
 
 .action-btn:hover {
@@ -888,6 +895,10 @@ table {
   margin-bottom: 1rem;
   display: block;
   transition: all 0.3s var(--transition);
+  -webkit-transition: all 0.3s var(--transition);
+  -moz-transition: all 0.3s var(--transition);
+  -ms-transition: all 0.3s var(--transition);
+  -o-transition: all 0.3s var(--transition);
 }
 
 .footer__link:hover {
@@ -1691,6 +1702,7 @@ flex-wrap: wrap;
   .container {
     max-width: 740px;
   }
+  
   .home__container,
   .deals__container,
   .checkout__container,
@@ -1852,7 +1864,6 @@ flex-wrap: wrap;
 
   .footer__bottom {
     flex-direction: column;
-
     align-items: center;
   }
 }
@@ -1891,6 +1902,5 @@ flex-wrap: wrap;
     display: block;
     width: 100%;
   }
-
 
 }
